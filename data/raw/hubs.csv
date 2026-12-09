@@ -1,0 +1,21 @@
+hub_id,hub_name,city,state,capacity
+HUB-001,Mumbai Bhiwandi Mega Hub,Mumbai,Maharashtra,24000
+HUB-002,Delhi NCR Kundli Hub,Delhi,Delhi,25000
+HUB-003,Bengaluru Nelamangala Hub,Bengaluru,Karnataka,22000
+HUB-004,Hyderabad Shamshabad Hub,Hyderabad,Telangana,18000
+HUB-005,Pune Chakan Sortation Center,Pune,Maharashtra,15000
+HUB-006,Chennai Sriperumbudur Hub,Chennai,Tamil Nadu,17000
+HUB-007,Kolkata Dankuni Hub,Kolkata,West Bengal,16000
+HUB-008,Ahmedabad Changodar Hub,Ahmedabad,Gujarat,14500
+HUB-009,Jaipur Vishwakarma Hub,Jaipur,Rajasthan,11000
+HUB-010,Lucknow Amausi Hub,Lucknow,Uttar Pradesh,10500
+HUB-011,Chandigarh Zirakpur Hub,Chandigarh,Chandigarh,9500
+HUB-012,Surat Sachin Hub,Surat,Gujarat,11500
+HUB-013,Indore Pithampur Hub,Indore,Madhya Pradesh,9000
+HUB-014,Kochi Kalamassery Hub,Kochi,Kerala,8500
+HUB-015,Nagpur MIHAN Central Hub,Nagpur,Maharashtra,12500
+HUB-016,Patna Bihta Sortation Hub,Patna,Bihar,8000
+HUB-017,Guwahati Amingaon Hub,Guwahati,Assam,7500
+HUB-018,Bhubaneswar Khordha Hub,Bhubaneswar,Odisha,8000
+HUB-019,Coimbatore Neelambur Hub,Coimbatore,Tamil Nadu,8500
+HUB-020,Vadodara Makarpura Hub,Vadodara,Gujarat,8500

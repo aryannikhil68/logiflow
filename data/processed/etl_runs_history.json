@@ -1,0 +1,22 @@
+[
+  {
+    "run_id": "RUN-20261209-002840-cbb5fb",
+    "started_at": "2026-12-09T00:28:40",
+    "finished_at": "2026-12-09T00:28:43",
+    "status": "SUCCESS_LOCAL_FILES",
+    "mode": "Demo / Processed Files",
+    "shipments_extracted": 10584,
+    "events_extracted": 60588,
+    "records_extracted": 71172,
+    "shipments_valid": 10270,
+    "events_valid": 58902,
+    "records_transformed": 69172,
+    "shipments_loaded": 10270,
+    "events_loaded": 58902,
+    "records_loaded": 69172,
+    "duplicate_records": 337,
+    "missing_value_records": 181,
+    "invalid_records": 1536,
+    "error_message": null
+  }
+]
